@@ -1,0 +1,35 @@
+# render.yaml — Render.com deployment (alternative to Railway)
+services:
+  - type: web
+    name: jobcomic-backend
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter  # $7/mo — upgrade to Standard for production
+    region: oregon
+    branch: main
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: OPENAI_API_KEY
+        sync: false  # Set manually in dashboard
+      - key: SERPAPI_KEY
+        sync: false
+      - key: RAPIDAPI_KEY
+        sync: false
+      - key: USAJOBS_API_KEY
+        sync: false
+      - key: USAJOBS_USER_AGENT
+        sync: false
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_CLIENT_EMAIL
+        sync: false
+      - key: FIREBASE_PRIVATE_KEY
+        sync: false
+      - key: API_SECRET
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false

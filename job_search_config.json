@@ -1,0 +1,347 @@
+{
+  "search_parameters": {
+    "job_titles": [
+      "AI ML Researcher",
+      "Machine Learning Engineer",
+      "AI Engineer",
+      "ML Engineer",
+      "Data Engineer",
+      "Research Engineer AI",
+      "Deep Learning Engineer",
+      "NLP Engineer",
+      "Computer Vision Engineer",
+      "MLOps Engineer",
+      "AI Research Scientist",
+      "Data Scientist ML",
+      "Research and Development Engineer",
+      "Applied Scientist",
+      "ML Research Engineer"
+    ],
+    "experience_range": {
+      "min_years": 0,
+      "max_years": 3
+    },
+    "time_filter": "last_24_hours",
+    "max_results_per_search": 50
+  },
+  
+  "locations": {
+    "priority_1": [
+      "Hyderabad, Telangana",
+      "Secunderabad, Telangana"
+    ],
+    "priority_2": [
+      "Bangalore, Karnataka",
+      "Bengaluru, Karnataka",
+      "Mumbai, Maharashtra",
+      "Pune, Maharashtra"
+    ],
+    "priority_3": [
+      "Chennai, Tamil Nadu",
+      "Delhi, NCR",
+      "Gurgaon, Haryana",
+      "Noida, Uttar Pradesh",
+      "Kolkata, West Bengal"
+    ],
+    "general": [
+      "India",
+      "Remote India"
+    ]
+  },
+  
+  "job_portals": {
+    "linkedin": {
+      "enabled": true,
+      "base_url": "https://www.linkedin.com/jobs/search/",
+      "filters": "f_TPR=r86400&f_E=1,2"
+    },
+    "indeed": {
+      "enabled": true,
+      "base_url": "https://in.indeed.com/jobs",
+      "filters": "fromage=1&explvl=entry_level"
+    },
+    "naukri": {
+      "enabled": true,
+      "base_url": "https://www.naukri.com/",
+      "filters": "experience=0,1,2,3"
+    },
+    "foundit": {
+      "enabled": true,
+      "base_url": "https://www.foundit.in/",
+      "filters": "experience=0-3"
+    },
+    "shine": {
+      "enabled": true,
+      "base_url": "https://www.shine.com/",
+      "filters": "experience=0-3"
+    },
+    "instahyre": {
+      "enabled": true,
+      "base_url": "https://www.instahyre.com/",
+      "filters": "experience=0-3"
+    },
+    "cutshort": {
+      "enabled": true,
+      "base_url": "https://cutshort.io/",
+      "filters": "experience=0-3"
+    },
+    "angellist": {
+      "enabled": true,
+      "base_url": "https://wellfound.com/jobs",
+      "filters": "experience=0-3"
+    }
+  },
+  
+  "company_career_pages": {
+    "tier_1_companies": [
+      {
+        "name": "Microsoft India",
+        "url": "https://careers.microsoft.com/professionals/us/en/search-results?keywords=machine%20learning&location=India",
+        "search_terms": ["AI", "ML", "Research"]
+      },
+      {
+        "name": "Google India",
+        "url": "https://careers.google.com/jobs/results/?location=India&q=machine%20learning",
+        "search_terms": ["AI", "ML", "Research"]
+      },
+      {
+        "name": "Amazon India",
+        "url": "https://www.amazon.jobs/en/search?base_query=machine+learning&loc_query=India",
+        "search_terms": ["ML", "AI", "Research"]
+      },
+      {
+        "name": "Meta India",
+        "url": "https://www.metacareers.com/jobs?location=India",
+        "search_terms": ["AI", "ML"]
+      },
+      {
+        "name": "Apple India",
+        "url": "https://jobs.apple.com/en-in/search?location=india",
+        "search_terms": ["ML", "AI"]
+      }
+    ],
+    "product_companies": [
+      {
+        "name": "Flipkart",
+        "url": "https://www.flipkartcareers.com/#!/joblist",
+        "search_terms": ["ML", "AI", "Data"]
+      },
+      {
+        "name": "Swiggy",
+        "url": "https://careers.swiggy.com/#/careers",
+        "search_terms": ["ML", "AI", "Data"]
+      },
+      {
+        "name": "Zomato",
+        "url": "https://www.zomato.com/careers",
+        "search_terms": ["ML", "AI"]
+      },
+      {
+        "name": "PhonePe",
+        "url": "https://www.phonepe.com/careers/",
+        "search_terms": ["ML", "AI"]
+      },
+      {
+        "name": "Paytm",
+        "url": "https://paytm.com/careers/",
+        "search_terms": ["ML", "AI"]
+      },
+      {
+        "name": "Ola",
+        "url": "https://www.olacabs.com/careers",
+        "search_terms": ["ML", "AI"]
+      },
+      {
+        "name": "Razorpay",
+        "url": "https://razorpay.com/jobs/",
+        "search_terms": ["ML", "AI", "Data"]
+      },
+      {
+        "name": "CRED",
+        "url": "https://careers.cred.club/",
+        "search_terms": ["ML", "AI"]
+      },
+      {
+        "name": "Urban Company",
+        "url": "https://www.urbancompany.com/careers",
+        "search_terms": ["ML", "AI"]
+      }
+    ],
+    "service_companies": [
+      {
+        "name": "TCS",
+        "url": "https://www.tcs.com/careers",
+        "search_terms": ["AI", "ML", "Research"]
+      },
+      {
+        "name": "Infosys",
+        "url": "https://www.infosys.com/careers/",
+        "search_terms": ["AI", "ML"]
+      },
+      {
+        "name": "Wipro",
+        "url": "https://careers.wipro.com/",
+        "search_terms": ["AI", "ML"]
+      },
+      {
+        "name": "HCL",
+        "url": "https://www.hcltech.com/careers",
+        "search_terms": ["AI", "ML"]
+      },
+      {
+        "name": "Accenture",
+        "url": "https://www.accenture.com/in-en/careers/jobsearch",
+        "search_terms": ["AI", "ML", "Analytics"]
+      },
+      {
+        "name": "Capgemini",
+        "url": "https://www.capgemini.com/careers/",
+        "search_terms": ["AI", "ML"]
+      }
+    ],
+    "ai_companies": [
+      {
+        "name": "NVIDIA India",
+        "url": "https://www.nvidia.com/en-in/about-nvidia/careers/",
+        "search_terms": ["AI", "ML", "Research"]
+      },
+      {
+        "name": "Intel India",
+        "url": "https://jobs.intel.com/",
+        "search_terms": ["AI", "ML"]
+      },
+      {
+        "name": "IBM India",
+        "url": "https://www.ibm.com/careers/",
+        "search_terms": ["AI", "ML", "Research"]
+      },
+      {
+        "name": "Qualcomm India",
+        "url": "https://www.qualcomm.com/company/careers",
+        "search_terms": ["AI", "ML"]
+      }
+    ]
+  },
+  
+  "government_portals": {
+    "central_government": [
+      {
+        "name": "UPSC",
+        "url": "https://upsc.gov.in/",
+        "check_frequency": "daily"
+      },
+      {
+        "name": "SSC",
+        "url": "https://ssc.nic.in/",
+        "check_frequency": "daily"
+      },
+      {
+        "name": "DRDO",
+        "url": "https://www.drdo.gov.in/drdo/careers/careers.jsp",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "ISRO",
+        "url": "https://www.isro.gov.in/Careers.html",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "BARC",
+        "url": "https://www.barc.gov.in/career/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "CSIR",
+        "url": "https://www.csir.res.in/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "NIELIT",
+        "url": "https://www.nielit.gov.in/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "NIC",
+        "url": "https://www.nic.in/",
+        "check_frequency": "weekly"
+      }
+    ],
+    "state_government": [
+      {
+        "name": "TSPSC (Telangana)",
+        "url": "https://tspsc.gov.in/",
+        "check_frequency": "daily",
+        "priority": "high"
+      },
+      {
+        "name": "Telangana State Jobs",
+        "url": "https://www.telangana.gov.in/",
+        "check_frequency": "daily",
+        "priority": "high"
+      },
+      {
+        "name": "Karnataka PSC",
+        "url": "https://kpsc.kar.nic.in/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "Maharashtra PSC",
+        "url": "https://mpsc.gov.in/",
+        "check_frequency": "weekly"
+      }
+    ],
+    "research_institutes": [
+      {
+        "name": "IISc Bangalore",
+        "url": "https://www.iisc.ac.in/careers/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "IIT Hyderabad",
+        "url": "https://www.iith.ac.in/careers/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "IIIT Hyderabad",
+        "url": "https://www.iiit.ac.in/careers/",
+        "check_frequency": "weekly"
+      },
+      {
+        "name": "TIFR",
+        "url": "https://www.tifr.res.in/",
+        "check_frequency": "weekly"
+      }
+    ]
+  },
+  
+  "scheduler": {
+    "run_interval_hours": 4,
+    "max_retries": 3,
+    "timeout_seconds": 30,
+    "delay_between_requests": 2
+  },
+  
+  "excel_output": {
+    "filename": "job_search_results.xlsx",
+    "remove_duplicates": true,
+    "sort_by": ["priority", "scraped_at"],
+    "columns": [
+      "Platform",
+      "Job Title",
+      "Company",
+      "Location",
+      "Posted Date",
+      "URL",
+      "Experience",
+      "Priority",
+      "Scraped At",
+      "Applied Status"
+    ]
+  },
+  
+  "notification": {
+    "enabled": false,
+    "email": "manvithmadhuvarsu@gmail.com",
+    "notify_on": ["high_priority_jobs", "errors"]
+  }
+}

@@ -1,0 +1,32 @@
+// storage.rules
+// Deploy with: firebase deploy --only storage
+
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // ─── Resume files ─────────────────────────────────────────────────────────
+    match /resumes/{userId}/{resumeId}/{filename} {
+      // Only the owning user can read/write their resume files
+      allow read: if request.auth != null
+        && request.auth.uid == userId;
+
+      allow create: if request.auth != null
+        && request.auth.uid == userId
+        // Max 10MB file size
+        && request.resource.size <= 10 * 1024 * 1024
+        // Only allow PDF and Word documents
+        && request.resource.contentType.matches('application/pdf')
+          || request.resource.contentType.matches('application/msword')
+          || request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+
+      allow delete: if request.auth != null
+        && request.auth.uid == userId;
+    }
+
+    // ─── Deny everything else ─────────────────────────────────────────────────
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

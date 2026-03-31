@@ -1,0 +1,44 @@
+// firestore.rules
+// Deploy with: firebase deploy --only firestore:rules
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Users ────────────────────────────────────────────────────────────────
+    match /users/{userId} {
+      // Users can only read/write their own document
+      allow read, update, delete: if request.auth != null
+        && request.auth.uid == userId;
+
+      // Allow creation only by the authenticated user themselves
+      allow create: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasAll(['email', 'createdAt']);
+    }
+
+    // ─── Resumes ──────────────────────────────────────────────────────────────
+    match /resumes/{resumeId} {
+      // Only the owning user can read their resumes
+      allow read: if request.auth != null
+        && request.auth.uid == resource.data.userId;
+
+      // Backend service account can update (for AI parsing results)
+      // The backend uses Firebase Admin SDK which bypasses rules —
+      // these rules protect direct client reads/writes
+
+      // User can create a resume linked to themselves
+      allow create: if request.auth != null
+        && request.auth.uid == request.resource.data.userId;
+
+      // User can update/delete their own resumes
+      allow update, delete: if request.auth != null
+        && request.auth.uid == resource.data.userId;
+    }
+
+    // ─── Deny everything else ────────────────────────────────────────────────
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

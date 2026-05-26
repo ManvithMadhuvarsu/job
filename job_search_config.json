@@ -28,7 +28,9 @@
   "locations": {
     "priority_1": [
       "Hyderabad, Telangana",
-      "Secunderabad, Telangana"
+      "Secunderabad, Telangana",
+      "HITEC City, Hyderabad",
+      "Gachibowli, Hyderabad"
     ],
     "priority_2": [
       "Bangalore, Karnataka",
@@ -46,6 +48,29 @@
     "general": [
       "India",
       "Remote India"
+    ]
+  },
+  "hyderabad_focus": {
+    "enabled": true,
+    "linkedin_last": true,
+    "preferred_city": "Hyderabad",
+    "preferred_state": "Telangana",
+    "startup_career_sites": [
+      {
+        "name": "Darwinbox",
+        "url": "https://darwinbox.com/careers",
+        "search_terms": ["AI", "ML", "Data", "Hyderabad"]
+      },
+      {
+        "name": "HighRadius",
+        "url": "https://www.highradius.com/careers/",
+        "search_terms": ["AI", "ML", "Engineering", "Hyderabad"]
+      },
+      {
+        "name": "T-Hub Startups",
+        "url": "https://t-hub.co/careers/",
+        "search_terms": ["AI", "ML", "Data", "Hyderabad"]
+      }
     ]
   },
   

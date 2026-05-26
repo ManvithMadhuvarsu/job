@@ -20,6 +20,12 @@ build/
 # Runtime outputs
 *.log
 *.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+.tmp/
+.pytest_cache/
 
 # Common local output folders
 uploads/
@@ -28,4 +34,3 @@ outputs/
 # OS/editor
 .DS_Store
 Thumbs.db
-

@@ -1,0 +1,63 @@
+{
+  "name": "Your Name",
+  "email": "your.email@example.com",
+  "phone": "+91-XXXXXXXXXX",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+  "github": "https://github.com/yourgithub",
+  "summary": "AI/ML Engineer with expertise in LLMs, RAG systems, multi-agent frameworks, and production ML pipelines. Experienced in Python, PyTorch, LangChain, LangGraph, Hugging Face, and cloud ML platforms.",
+  "skills": [
+    "Python", "PyTorch", "TensorFlow", "scikit-learn", "NumPy", "pandas",
+    "Hugging Face", "Transformers", "BERT", "GPT-4", "LLaMA", "LLaMA 3.3",
+    "Groq", "LangChain", "LangGraph", "RAG", "Retrieval-Augmented Generation",
+    "Vector Databases", "Embeddings", "NLP", "NLU", "Prompt Engineering",
+    "Fine-tuning", "RLHF", "LoRA", "QLoRA", "Agentic AI", "AI Agents",
+    "Multi-Agent Systems", "Tool Calling", "Function Calling", "MCP",
+    "LLM Orchestration", "SimCLR", "MoCo", "BYOL", "Self-Supervised Learning",
+    "GraphSAGE", "GNN", "CUDA", "Mixed Precision Training", "Model Quantization",
+    "ONNX", "Deep Learning", "Computer Vision", "Multimodal Learning",
+    "Time Series Forecasting", "Anomaly Detection", "Drift Detection",
+    "MLOps", "CI/CD", "Docker", "Kubernetes", "GitHub Actions",
+    "FastAPI", "Flask", "REST API", "Microservices", "ETL", "ELT",
+    "Feature Engineering", "Data Cleaning", "Data Warehousing",
+    "Kafka", "PostgreSQL", "MySQL", "MongoDB", "Snowflake", "BigQuery",
+    "GCP", "Vertex AI", "GCS", "Cloud Run", "AWS", "Azure",
+    "Streamlit", "Plotly", "Power BI", "Model Evaluation", "A/B Testing",
+    "Experiment Tracking", "MLflow", "Weights & Biases",
+    "Production ML", "Model Deployment", "Scalable AI Systems",
+    "Research", "Academic Writing", "IEEE", "arXiv"
+  ],
+  "experience_years": 1,
+  "education": [
+    {
+      "degree": "B.Tech",
+      "field": "Computer Science / AI",
+      "institution": "Your University",
+      "year": 2024
+    }
+  ],
+  "target_roles": [
+    "AI/ML Intern", "Machine Learning Intern", "Data Science Intern", "NLP Intern",
+    "Deep Learning Intern", "MLOps Intern", "Data Engineering Intern", "Cloud ML Intern",
+    "Research Intern AI ML", "LLM Intern", "GenAI Intern",
+    "Junior ML Engineer", "Junior Data Scientist", "Junior AI Engineer",
+    "Junior NLP Engineer", "Junior Data Engineer", "Associate ML Engineer",
+    "Associate AI Engineer", "Graduate ML Engineer", "Junior MLOps Engineer",
+    "Junior LLM Engineer", "ML Engineer", "AI Engineer", "Data Scientist",
+    "NLP Engineer", "LLM Engineer", "GenAI Engineer", "MLOps Engineer",
+    "Data Engineer", "AI Research Engineer", "Applied ML Engineer", "Applied Scientist",
+    "Deep Learning Engineer", "Computer Vision Engineer", "Conversational AI Engineer",
+    "AI Backend Engineer", "RAG Engineer", "Agentic AI Developer",
+    "AI Platform Engineer", "Cloud ML Engineer", "AI Solutions Engineer",
+    "ML Infrastructure Engineer", "AI Software Engineer", "Research Engineer ML AI",
+    "Multimodal ML Engineer", "Forecasting ML Engineer", "Time Series ML Engineer",
+    "AI Automation Engineer", "Prompt Engineer", "AI Integration Engineer",
+    "LangChain Developer", "LangGraph Developer", "Retrieval Systems Engineer",
+    "Knowledge Graph Engineer", "AI API Developer"
+  ],
+  "target_locations": [
+    "Hyderabad", "Bengaluru", "Bangalore", "Chennai",
+    "Visakhapatnam", "Vizag", "Amaravati", "Remote", "India Remote", "Anywhere Remote"
+  ],
+  "max_yoe": 3,
+  "preferred_salary_range": "4-20 LPA"
+}

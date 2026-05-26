@@ -1,0 +1,80 @@
+%% AI-Tailored Resume Template — ATS Optimized
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\definecolor{accent}{RGB}{34, 199, 184}  % Mint
+\definecolor{dark}{RGB}{16, 19, 30}
+
+\hypersetup{colorlinks=true, urlcolor=accent}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=2pt}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+\begin{document}
+
+%% ─── HEADER ─────────────────────────────────────────────
+\begin{center}
+  {\LARGE\bfseries {{NAME}}} \\[4pt]
+  \faEnvelope~\href{mailto:{{EMAIL}}}{{{EMAIL}}} \quad
+  \faPhone~{{PHONE}} \\[2pt]
+  \faLinkedin~\href{{{LINKEDIN}}}{LinkedIn} \quad
+  \faGithub~\href{{{GITHUB}}}{GitHub}
+\end{center}
+
+%% ─── SUMMARY ─────────────────────────────────────────────
+\section{Professional Summary}
+{{SUMMARY}}
+
+%% ─── SKILLS ──────────────────────────────────────────────
+\section{Technical Skills}
+\textbf{Core:} {{SKILLS}}
+
+%% ─── EXPERIENCE ──────────────────────────────────────────
+\section{Experience}
+\textbf{AI/ML Engineer} \hfill \textit{2023 -- Present} \\
+\textit{Organization Name} \hfill Location
+\begin{itemize}
+  \item Built production RAG pipeline with LangChain + Qdrant serving 10k+ daily queries
+  \item Fine-tuned LLaMA 3.3 with LoRA/QLoRA achieving 15\% improvement on domain tasks
+  \item Designed multi-agent orchestration system using LangGraph for automated workflows
+  \item Deployed FastAPI ML services on GCP Cloud Run with 99.9\% uptime
+\end{itemize}
+
+%% ─── PROJECTS ────────────────────────────────────────────
+\section{Projects}
+\textbf{Multi-Agent Job Search System} \hfill \href{https://github.com}{GitHub}
+\begin{itemize}
+  \item Architected autonomous multi-agent system using LangGraph for continuous job discovery
+  \item Integrated Greenhouse, Lever, Ashby, SmartRecruiters APIs with Ollama-based matching
+  \item Built real-time dashboard with React, WebSockets, and interactive geo-map visualization
+\end{itemize}
+
+\textbf{LLM-Powered RAG Pipeline} \hfill \href{https://github.com}{GitHub}
+\begin{itemize}
+  \item Built end-to-end RAG system with Hugging Face Transformers + Qdrant vector DB
+  \item Implemented hybrid search (BM25 + dense) with cross-encoder reranking
+  \item Achieved 87\% answer faithfulness on custom evaluation benchmark
+\end{itemize}
+
+%% ─── EDUCATION ───────────────────────────────────────────
+\section{Education}
+\textbf{B.Tech in Computer Science (AI/ML)} \hfill \textit{2024} \\
+\textit{Your University} \hfill GPA: X.X/10
+
+%% ─── CERTIFICATIONS ──────────────────────────────────────
+\section{Certifications \& Publications}
+\begin{itemize}
+  \item AWS Certified ML Specialty / GCP Professional ML Engineer
+  \item Research paper: [Title], IEEE / arXiv
+\end{itemize}
+
+\end{document}
